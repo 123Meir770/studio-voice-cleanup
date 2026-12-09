@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.wav
+*.m4a
+venv/
+.venv/
+models/
+dfout/
+sep/
